@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(62, 55, 55);
+}
+header {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  display: flex;
+  gap: 12px;
+}
+header button {
+  font-size: 17px;
+  color: orange;
+  padding: 7px;
+  background-color: white;
+  transition: 0.3s;
+  border-radius: 20px;
+  border: 0.5px solid orange;
+}
+header button:hover {
+  color: white;
+  background-color: black;
+}
+header input {
+  width: 400px;
+  padding: 5px;
+  border-radius: 20px;
+  border: 1.5px solid orange;
+  font-size: 15px;
+}
+header select {
+  width: 250px;
+  padding: 5px;
+  border-radius: 20px;
+  border: 1.5px solid orange;
+  color: black;
+  font-size: 15px;
+}
+.list1 {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.list2 {
+  padding: 20px;
+  width: 300px;
+  height: 310px;
+  background-color: rgb(116, 110, 110);
+  border-radius: 20px;
+  border: 0.7px solid orange;
+  box-shadow: 5px 5px 10px 6px orange;
+}
+.list2 img {
+  margin-left: 55px;
+  width: 100px;
+  height: 110px;
+}
+.list2 h3 {
+  margin-top: 10px;
+  font-size: 17px;
+  width: 200px;
+}
+.list2 p {
+  margin-top: 5px;
+
+  font-size: 17px;
+}
+.list2 button {
+  margin-top: 10px;
+  width: 50px;
+  padding: 3px;
+  border-radius: 10px;
+  border: 2px solid orange;
+}
+.list3 {
+  margin-top: 30px;
+  margin-left: 150px;
+}
+.load {
+  font-size: 50px;
+}

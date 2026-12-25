@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h3 class="load" id="load" style="display: none">Loading...</h3>
+    <header>
+      <button id="qosh" type="button">Qo'shish</button>
+      <input id="input" type="text" placeholder="Enter your movie name" />
+      <select name="all" id="all">
+        <option value="">All</option>
+        <option value="arzon">Arzon</option>
+        <option value="qimmat">Qimmat</option>
+      </select>
+      <select name="sort" id="sort">
+        <option value="">Sort</option>
+        <option value="price-asc">Narx: arzon => qimmat</option>
+        <option value="price-desc">Narx: qimmat => arzon</option>
+      </select>
+      <button id="search" type="button">Search</button>
+    </header>
+    <div class="list1" id="list"></div>
+
+    <script defer src="./imtihon.js"></script>
+  </body>
+</html>
